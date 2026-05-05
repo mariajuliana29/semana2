@@ -1,0 +1,8 @@
+Es importante porque la terminal le facilita mucho el trabajo a un desarrollador en el día a día, 
+ya que en lugar de estar dando muchos clics puede moverse entre carpetas de forma más rápida y directa. 
+También permite crear, eliminar y organizar archivos de manera más eficiente, lo que hace que todo el proceso 
+sea más ágil y ordenado. Además, muchas herramientas de programación funcionan desde la terminal, por ejemplo 
+para instalar programas, ejecutar proyectos o trabajar con el código, entonces saber usarla ayuda a evitar errores y a tener más control sobre lo que se está haciendo.
+Por otra parte, usar la terminal permite entender mejor cómo funciona el sistema operativo y la estructura de los archivos, lo cual es clave cuando se está desarrollando un proyecto.
+También es muy útil cuando hay muchos archivos o carpetas, porque facilita mantener todo organizado sin perder tiempo. Incluso cuando se trabaja en equipo, saber usar la terminal
+ayuda a seguir mejor los procesos y a colaborar de forma más eficiente, ya que muchas tareas compartidas se hacen desde allí.
